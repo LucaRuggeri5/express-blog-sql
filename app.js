@@ -5,6 +5,10 @@ const app = express()
 // porta del localhost
 const port = 3000
 
+// importo errorServer e notFound
+const errorServer = require('./middlewares/errorServer');
+const notFound = require('./middlewares/notFound');
+
 // chiamata di posts.js
 const postsRouter = require('./routers/posts')
 
